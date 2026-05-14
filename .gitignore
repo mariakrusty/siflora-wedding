@@ -1,0 +1,13 @@
+# Original design bundle (kept locally as reference, not published)
+si-flora-fedor-anna-wedding-design-system/
+design.tar.gz
+design.bin
+
+# macOS
+.DS_Store
+
+# Claude local state
+.claude/
+
+# Server log
+*.log
